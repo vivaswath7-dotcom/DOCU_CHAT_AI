@@ -1,0 +1,22 @@
+
+# API keys and secrets
+.env
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Vector database
+chroma_langchain_db/
+
+# Uploaded documents and temporary files
+*.pdf
+temp/
+
+# Editor files
+.vscode/
+.DS_Store
