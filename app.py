@@ -44,11 +44,43 @@ st.markdown("""
 h1, h2, h3, h4, h5 {
     color: #172554 !important;
     font-weight: 700 !important;
+    font-family: "Segoe UI", Arial, sans-serif;
 }
 
 /* Paragraphs and normal text */
 p, li, label, span {
     color: #334155;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Chat and document response tables */
+[data-testid="stMarkdownContainer"] table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    color: #334155;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 15px;
+}
+
+[data-testid="stMarkdownContainer"] th {
+    background: #eaf2ff;
+    color: #172554 !important;
+    font-weight: 700;
+    border: 1px solid #b8c4d6;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+[data-testid="stMarkdownContainer"] td {
+    color: #334155 !important;
+    border: 1px solid #b8c4d6;
+    padding: 10px 12px;
+    line-height: 1.5;
+}
+
+[data-testid="stMarkdownContainer"] tr:nth-child(even) td {
+    background: #f8fafc;
 }
 
 /* Sidebar */
